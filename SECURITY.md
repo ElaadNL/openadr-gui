@@ -10,8 +10,6 @@ SPDX-License-Identifier: Apache-2.0
 
 This file provides guidance on how to responsibly report security vulnerabilities or concerns for this project.
 
-This project is a fork of [Eclipse Mosquitto](https://github.com/eclipse-mosquitto/mosquitto). For vulnerabilities in Mosquitto code that was not modified by us, please refer to [Mosquitto's security policy](https://github.com/eclipse-mosquitto/mosquitto/blob/master/SECURITY.md).
-
 ---
 
 ## Reporting Security Issues
